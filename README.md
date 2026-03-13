@@ -1,5 +1,8 @@
 # PulseCare Frontend
 
+🌐 Driftsatt applikation  
+https://pulsecare.online
+
 Detta repository innehåller frontend-koden för **PulseCare**.
 
 All dokumentation kring UI, UX, designprinciper, tillgänglighet och komponenter finns samlad i projektets **wiki** och ska betraktas som **single source of truth** för hur användargränssnittet ska utformas och implementeras.
